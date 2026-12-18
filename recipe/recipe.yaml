@@ -18,7 +18,6 @@ build:
   python:
     entry_points:
       - pyskills-doc = pyskills.cli:doc_cli
-      - pyskills-llms = pyskills.llms:llms_cli
 
 requirements:
   host:
@@ -43,7 +42,6 @@ tests:
         - python ${{ python_min }}.*
     script:
       - pyskills-doc --help
-      - pyskills-llms --help
 
 about:
   summary: Python-native skills system
