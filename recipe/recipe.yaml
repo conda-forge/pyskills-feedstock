@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.0.40"
+  version: "0.0.49"
 
 package:
   name: pyskills
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/p/pyskills/pyskills-${{ version }}.tar.gz
-  sha256: 59383e51196a9c0ac7d70a72317df5f1ba0511fba14ff2ef6135957db238a74c
+  sha256: 1503a9595199cb10f6796540ff0ab12d7fe8e3b06e2c005525089dc9f94aa0fc
 
 build:
   number: 0
@@ -18,7 +18,6 @@ build:
   python:
     entry_points:
       - pyskills-doc = pyskills.cli:doc_cli
-      - pyskills-llms = pyskills.llms:llms_cli
 
 requirements:
   host:
@@ -27,9 +26,8 @@ requirements:
     - pip
   run:
     - python >=${{ python_min }}
-    - fastaudit
-    - fastcore >=2.3.3
-    - pyyaml >=6.0
+    - fastaudit >=0.2.10
+    - fastcore >=2.3.5
 
 tests:
   - python:
@@ -44,7 +42,6 @@ tests:
         - python ${{ python_min }}.*
     script:
       - pyskills-doc --help
-      - pyskills-llms --help
 
 about:
   summary: Python-native skills system
