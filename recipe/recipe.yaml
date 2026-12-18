@@ -27,9 +27,8 @@ requirements:
     - pip
   run:
     - python >=${{ python_min }}
-    - fastaudit
-    - fastcore >=2.3.3
-    - pyyaml >=6.0
+    - fastaudit >=0.2.10
+    - fastcore >=2.3.5
 
 tests:
   - python:
