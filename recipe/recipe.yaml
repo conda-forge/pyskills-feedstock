@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.0.54"
+  version: "0.0.56"
 
 package:
   name: pyskills
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/p/pyskills/pyskills-${{ version }}.tar.gz
-  sha256: e329869a7c541ee569afb2ae08d740ac96535298a5c13b7e1e4f5f7b253cd7e8
+  sha256: 226852974bdf4873905dd28774e6aa27d8cc0a3dad3911144d44f1d69bbed71a
 
 build:
   number: 0
@@ -27,7 +27,7 @@ requirements:
   run:
     - python >=${{ python_min }}
     - fastaudit >=0.2.10
-    - fastcore >=2.3.8
+    - fastcore >=2.3.35
 
 tests:
   - python:
