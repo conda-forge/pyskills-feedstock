@@ -27,7 +27,7 @@ requirements:
   run:
     - python >=${{ python_min }}
     - fastaudit >=0.2.10
-    - fastcore >=2.3.8
+    - fastcore >=2.3.35
 
 tests:
   - python:
