@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.0.60"
+  version: "0.0.61"
 
 package:
   name: pyskills
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/p/pyskills/pyskills-${{ version }}.tar.gz
-  sha256: adc5ee534840eca6245441a868e91e60393c3fbcb5d4b68985763bfff4c2bbb3
+  sha256: 944b5ae745d0944eb2cce56fe9053929994710a6fd4f311f48c0090ed8ef63c2
 
 build:
   number: 0
